@@ -31,7 +31,8 @@ jobs:
 
       - name: Build EXE
         run: |
-          pyinstaller --noconfirm --clean --onefile --windowed --name ScreenOCR screen_ocr.py
+         pyinstaller --noconfirm --clean --onefile --windowed --collect-all rapidocr_onnxruntime --collect-all onnxruntime --name ScreenOCR screen_ocr.py
+
 
       - name: Upload EXE
         uses: actions/upload-artifact@v4
